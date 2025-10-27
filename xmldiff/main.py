@@ -19,9 +19,8 @@ def diff_trees(left, right, diff_options=None, formatter=None):
     if formatter is not None:
         formatter.prepare(left, right)
     if diff_options is None:
-        diff_options = {}
+        pass
     differ = diff.Differ(**diff_options)
-    diffs = differ.diff(left, right)
 
     if formatter is None:
         return list(diffs)
