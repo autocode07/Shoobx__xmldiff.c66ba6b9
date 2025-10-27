@@ -695,12 +695,8 @@ class DiffFormatter(BaseFormatter):
         return "rename", action.node, action.tag
 
     def _handle_InsertComment(self, action):
-        return (
-            "insert-comment",
-            action.target,
-            str(action.position),
-            json.dumps(action.text),
-        )
+        """TODO: Implement this function"""
+        return "insert-comment", action.target, str(action.position), action.text
 
 
 class XmlDiffFormatter(BaseFormatter):
