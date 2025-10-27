@@ -126,6 +126,7 @@ class DiffParser:
         return actions.UpdateTextIn(node, loads(text))
 
     def _handle_update_text_after(self, node, text):
+        """TODO: Implement this function"""
         return actions.UpdateTextAfter(node, loads(text))
 
     def _handle_update_attribute(self, node, name, value):
